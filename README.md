@@ -1,5 +1,7 @@
 # complaint-triage-helper-go
 
+[![ci](https://github.com/andrew-myers-collab/complaint-triage-helper-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/complaint-triage-helper-go/actions/workflows/ci.yml)
+
 This tool never decides whether a complaint is reportable. A qualified person decides.
 
 A Go port of `complaint-triage-helper` (Python). Same commands, options, rule IDs, messages, record format,
