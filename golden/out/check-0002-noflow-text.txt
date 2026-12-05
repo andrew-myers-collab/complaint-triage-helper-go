@@ -1,0 +1,2 @@
+WARN  REC005 decision: 1 flag(s) and no decision recorded (open item for the reviewer)
+samples/records/CT-DEMO-0002.json: 0 error(s), 1 warning(s)

@@ -1,0 +1,8 @@
+**samples/flows/bad-flow.json: 4 error(s), 0 warning(s)**
+
+| ID | Sev | Where | Message |
+|---|---|---|---|
+| FLW001 | ERROR | q_loop_a | next target 'q_ghost' is not a node ID or 'end' |
+| FLW003 | ERROR | q_loop_a | cycle: q_loop_a -> q_loop_b -> q_loop_a |
+| FLW004 | ERROR | q_start | next map has no entry for answer 'no' |
+| FLW006 | ERROR | q_final | text contains the decision phrase 'is reportable' |

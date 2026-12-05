@@ -1,0 +1,11 @@
+{
+  "target": "samples/records/CT-DEMO-0003.json",
+  "findings": [
+    {
+      "id": "REC005",
+      "sev": "WARN",
+      "where": "decision",
+      "msg": "1 flag(s) and no decision recorded (open item for the reviewer)"
+    }
+  ]
+}

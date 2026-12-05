@@ -1,0 +1,42 @@
+{
+  "q_event": {
+    "answer": "Reporter says a DEMO kit was missing one part.",
+    "reason": ""
+  },
+  "q_catalog": {
+    "answer": "",
+    "reason": ""
+  },
+  "q_labeled": {
+    "answer": "unknown",
+    "reason": "reporter did not say"
+  },
+  "q_injury": {
+    "answer": "no",
+    "reason": ""
+  },
+  "q_malfunction": {
+    "answer": "no",
+    "reason": "missing part, not a malfunction"
+  },
+  "q_packaging": {
+    "answer": "yes",
+    "reason": "kit content complaint"
+  },
+  "q_returned": {
+    "answer": "no",
+    "reason": ""
+  },
+  "q_units": {
+    "answer": "1",
+    "reason": ""
+  },
+  "q_reporter": {
+    "answer": "other",
+    "reason": ""
+  },
+  "q_aware": {
+    "answer": "2026-05-01",
+    "reason": "date of the web form entry"
+  }
+}

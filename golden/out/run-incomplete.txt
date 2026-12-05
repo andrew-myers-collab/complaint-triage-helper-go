@@ -1,0 +1,92 @@
+{
+  "record_id": "CT-DEMO-0001",
+  "flow_id": "DEMO-INTAKE",
+  "flow_version": "1.0",
+  "flow_sha256": "0b70c9c3bdd071245c75ff2d841f0ab25a211a24f95926feb681ff0d05c8021c",
+  "entered_by": "Complaint handler",
+  "created": "2026-05-02T09:00:00",
+  "answers": [
+    {
+      "node": "q_event",
+      "question": "Describe the event in the reporter's words.",
+      "answer": "Reporter says a DEMO kit was missing one part.",
+      "reason": null,
+      "time": "2026-05-02T09:00:00"
+    },
+    {
+      "node": "q_catalog",
+      "question": "DEMO catalog number of the device (for example DEMO-1001).",
+      "answer": "",
+      "reason": "",
+      "time": "2026-05-02T09:00:00"
+    },
+    {
+      "node": "q_labeled",
+      "question": "Was the device used as labeled, according to the reporter?",
+      "answer": "unknown",
+      "reason": "reporter did not say",
+      "time": "2026-05-02T09:00:00"
+    },
+    {
+      "node": "q_injury",
+      "question": "Does the report mention any injury or medical treatment?",
+      "answer": "no",
+      "reason": "",
+      "time": "2026-05-02T09:00:00"
+    },
+    {
+      "node": "q_malfunction",
+      "question": "Does the report describe a device malfunction (the device did not perform as intended)?",
+      "answer": "no",
+      "reason": "missing part, not a malfunction",
+      "time": "2026-05-02T09:00:00"
+    },
+    {
+      "node": "q_packaging",
+      "question": "Is the complaint about packaging, labeling, or appearance only?",
+      "answer": "yes",
+      "reason": "kit content complaint",
+      "time": "2026-05-02T09:00:00"
+    },
+    {
+      "node": "q_returned",
+      "question": "Has the device been returned for evaluation?",
+      "answer": "no",
+      "reason": null,
+      "time": "2026-05-02T09:00:00"
+    },
+    {
+      "node": "q_units",
+      "question": "Number of units involved.",
+      "answer": "1",
+      "reason": null,
+      "time": "2026-05-02T09:00:00"
+    },
+    {
+      "node": "q_reporter",
+      "question": "Reporter type.",
+      "answer": "other",
+      "reason": null,
+      "time": "2026-05-02T09:00:00"
+    },
+    {
+      "node": "q_aware",
+      "question": "Date the company first became aware of the event",
+      "answer": "2026-05-01",
+      "reason": "date of the web form entry",
+      "time": "2026-05-02T09:00:00"
+    }
+  ],
+  "flags": [
+    {
+      "id": "USE_UNKNOWN",
+      "text": "The use of the device is not known. Ask the reporter for more information."
+    }
+  ],
+  "reference_dates": {
+    "aware": "2026-05-01",
+    "plus_30_calendar_days": "2026-05-31",
+    "plus_5_work_days": "2026-05-08"
+  },
+  "decision": null
+}

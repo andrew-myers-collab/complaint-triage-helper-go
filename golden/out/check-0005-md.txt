@@ -1,0 +1,5 @@
+**samples/records/CT-DEMO-0005.json: 1 error(s), 0 warning(s)**
+
+| ID | Sev | Where | Message |
+|---|---|---|---|
+| REC004 | ERROR | decision | record changed after the decision (record_sha256 does not match) |

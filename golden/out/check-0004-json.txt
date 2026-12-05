@@ -1,0 +1,29 @@
+{
+  "target": "samples/records/CT-DEMO-0004.json",
+  "findings": [
+    {
+      "id": "REC001",
+      "sev": "ERROR",
+      "where": "q_catalog",
+      "msg": "required question has no answer"
+    },
+    {
+      "id": "REC002",
+      "sev": "ERROR",
+      "where": "q_catalog",
+      "msg": "reason or evidence is empty"
+    },
+    {
+      "id": "REC002",
+      "sev": "ERROR",
+      "where": "q_injury",
+      "msg": "reason or evidence is empty"
+    },
+    {
+      "id": "REC005",
+      "sev": "WARN",
+      "where": "decision",
+      "msg": "1 flag(s) and no decision recorded (open item for the reviewer)"
+    }
+  ]
+}

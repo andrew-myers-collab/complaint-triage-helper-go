@@ -1,0 +1,4 @@
+{
+  "target": "samples/records/CT-DEMO-0001.json",
+  "findings": []
+}

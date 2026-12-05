@@ -1,0 +1,54 @@
+{
+  "q_event": {
+    "answer": "DEMO-3003 handpiece stopped after 10 seconds of use; procedure finished with a spare.",
+    "reason": ""
+  },
+  "q_catalog": {
+    "answer": "DEMO-3003",
+    "reason": "catalog number on the returned unit label"
+  },
+  "q_lot": {
+    "answer": "DEMO-LOT-31",
+    "reason": ""
+  },
+  "q_labeled": {
+    "answer": "yes",
+    "reason": "reporter confirms use per the instructions for use"
+  },
+  "q_injury": {
+    "answer": "no",
+    "reason": "reporter states no injury and no delay of treatment"
+  },
+  "q_malfunction": {
+    "answer": "yes",
+    "reason": "device stopped during use"
+  },
+  "q_malfunction_detail": {
+    "answer": "Motor stopped; no smoke or heat noted.",
+    "reason": "intake call notes"
+  },
+  "q_recurrence": {
+    "answer": "first report",
+    "reason": "no earlier complaint for DEMO-3003 in the demo log"
+  },
+  "q_returned": {
+    "answer": "yes",
+    "reason": ""
+  },
+  "q_units": {
+    "answer": "1",
+    "reason": ""
+  },
+  "q_reporter": {
+    "answer": "sales representative",
+    "reason": ""
+  },
+  "q_aware": {
+    "answer": "2026-04-14",
+    "reason": "date of the sales representative call"
+  },
+  "q_notes": {
+    "answer": "Unit received at the demo returns desk.",
+    "reason": ""
+  }
+}

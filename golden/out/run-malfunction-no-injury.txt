@@ -1,0 +1,113 @@
+{
+  "record_id": "CT-DEMO-0001",
+  "flow_id": "DEMO-INTAKE",
+  "flow_version": "1.0",
+  "flow_sha256": "0b70c9c3bdd071245c75ff2d841f0ab25a211a24f95926feb681ff0d05c8021c",
+  "entered_by": "Complaint handler",
+  "created": "2026-04-15T09:00:00",
+  "answers": [
+    {
+      "node": "q_event",
+      "question": "Describe the event in the reporter's words.",
+      "answer": "DEMO-3003 handpiece stopped after 10 seconds of use; procedure finished with a spare.",
+      "reason": null,
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_catalog",
+      "question": "DEMO catalog number of the device (for example DEMO-1001).",
+      "answer": "DEMO-3003",
+      "reason": "catalog number on the returned unit label",
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_lot",
+      "question": "Lot number, if known.",
+      "answer": "DEMO-LOT-31",
+      "reason": null,
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_labeled",
+      "question": "Was the device used as labeled, according to the reporter?",
+      "answer": "yes",
+      "reason": "reporter confirms use per the instructions for use",
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_injury",
+      "question": "Does the report mention any injury or medical treatment?",
+      "answer": "no",
+      "reason": "reporter states no injury and no delay of treatment",
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_malfunction",
+      "question": "Does the report describe a device malfunction (the device did not perform as intended)?",
+      "answer": "yes",
+      "reason": "device stopped during use",
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_malfunction_detail",
+      "question": "Describe the malfunction as reported.",
+      "answer": "Motor stopped; no smoke or heat noted.",
+      "reason": "intake call notes",
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_recurrence",
+      "question": "Has the same problem been reported before for this device?",
+      "answer": "first report",
+      "reason": "no earlier complaint for DEMO-3003 in the demo log",
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_returned",
+      "question": "Has the device been returned for evaluation?",
+      "answer": "yes",
+      "reason": null,
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_units",
+      "question": "Number of units involved.",
+      "answer": "1",
+      "reason": null,
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_reporter",
+      "question": "Reporter type.",
+      "answer": "sales representative",
+      "reason": null,
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_aware",
+      "question": "Date the company first became aware of the event",
+      "answer": "2026-04-14",
+      "reason": "date of the sales representative call",
+      "time": "2026-04-15T09:00:00"
+    },
+    {
+      "node": "q_notes",
+      "question": "Other notes for the reviewer.",
+      "answer": "Unit received at the demo returns desk.",
+      "reason": null,
+      "time": "2026-04-15T09:00:00"
+    }
+  ],
+  "flags": [
+    {
+      "id": "MALFUNCTION_DESCRIBED",
+      "text": "The report describes a device malfunction. A qualified person must review it against the company MDR procedure."
+    }
+  ],
+  "reference_dates": {
+    "aware": "2026-04-14",
+    "plus_30_calendar_days": "2026-05-14",
+    "plus_5_work_days": "2026-04-21"
+  },
+  "decision": null
+}

@@ -1,0 +1,309 @@
+[
+  {
+    "name": "flowcheck-demo-text",
+    "args": [
+      "flow-check",
+      "samples/flows/demo-intake.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "flowcheck-demo-json",
+    "args": [
+      "--format",
+      "json",
+      "flow-check",
+      "samples/flows/demo-intake.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "flowcheck-bad-text",
+    "args": [
+      "flow-check",
+      "samples/flows/bad-flow.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "flowcheck-bad-json",
+    "args": [
+      "flow-check",
+      "samples/flows/bad-flow.json",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "flowcheck-bad-md",
+    "args": [
+      "flow-check",
+      "samples/flows/bad-flow.json",
+      "--format",
+      "md"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-0001-json",
+    "args": [
+      "check",
+      "samples/records/CT-DEMO-0001.json",
+      "--flow",
+      "samples/flows/demo-intake.json",
+      "--format",
+      "json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check-0002-json",
+    "args": [
+      "check",
+      "samples/records/CT-DEMO-0002.json",
+      "--flow",
+      "samples/flows/demo-intake.json",
+      "--format",
+      "json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check-0003-json",
+    "args": [
+      "check",
+      "samples/records/CT-DEMO-0003.json",
+      "--flow",
+      "samples/flows/demo-intake.json",
+      "--format",
+      "json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "check-0004-json",
+    "args": [
+      "check",
+      "samples/records/CT-DEMO-0004.json",
+      "--flow",
+      "samples/flows/demo-intake.json",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-0005-json",
+    "args": [
+      "check",
+      "samples/records/CT-DEMO-0005.json",
+      "--flow",
+      "samples/flows/demo-intake.json",
+      "--format",
+      "json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-0004-text",
+    "args": [
+      "check",
+      "samples/records/CT-DEMO-0004.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-0005-md",
+    "args": [
+      "--format",
+      "md",
+      "check",
+      "samples/records/CT-DEMO-0005.json"
+    ],
+    "exit": 1
+  },
+  {
+    "name": "check-0002-noflow-text",
+    "args": [
+      "check",
+      "samples/records/CT-DEMO-0002.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "report-0002-text",
+    "args": [
+      "report",
+      "samples/records/CT-DEMO-0002.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "report-0003-md",
+    "args": [
+      "report",
+      "samples/records/CT-DEMO-0003.json",
+      "--format",
+      "md"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "report-0004-text",
+    "args": [
+      "report",
+      "samples/records/CT-DEMO-0004.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "report-0005-json",
+    "args": [
+      "--format",
+      "json",
+      "report",
+      "samples/records/CT-DEMO-0005.json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "report-0005-md",
+    "args": [
+      "report",
+      "samples/records/CT-DEMO-0005.json",
+      "--format",
+      "md"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "demo-text",
+    "args": [
+      "demo"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "demo-json",
+    "args": [
+      "demo",
+      "--format",
+      "json"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "demo-md",
+    "args": [
+      "--format",
+      "md",
+      "demo"
+    ],
+    "exit": 0
+  },
+  {
+    "name": "run-cosmetic-packaging",
+    "args": [
+      "run",
+      "samples/flows/demo-intake.json",
+      "--out",
+      "{tmp}/new.json",
+      "--entered-by",
+      "Complaint handler",
+      "--answers",
+      "samples/answers/cosmetic-packaging.json",
+      "--today",
+      "2026-02-11"
+    ],
+    "file": "{tmp}/new.json",
+    "exit": 0
+  },
+  {
+    "name": "run-injury-mention",
+    "args": [
+      "run",
+      "samples/flows/demo-intake.json",
+      "--out",
+      "{tmp}/new.json",
+      "--entered-by",
+      "Complaint handler",
+      "--answers",
+      "samples/answers/injury-mention.json",
+      "--today",
+      "2026-03-04"
+    ],
+    "file": "{tmp}/new.json",
+    "exit": 0
+  },
+  {
+    "name": "run-malfunction-no-injury",
+    "args": [
+      "run",
+      "samples/flows/demo-intake.json",
+      "--out",
+      "{tmp}/new.json",
+      "--entered-by",
+      "Complaint handler",
+      "--answers",
+      "samples/answers/malfunction-no-injury.json",
+      "--today",
+      "2026-04-15"
+    ],
+    "file": "{tmp}/new.json",
+    "exit": 0
+  },
+  {
+    "name": "run-incomplete",
+    "args": [
+      "run",
+      "samples/flows/demo-intake.json",
+      "--out",
+      "{tmp}/new.json",
+      "--entered-by",
+      "Complaint handler",
+      "--answers",
+      "samples/answers/incomplete.json",
+      "--today",
+      "2026-05-02"
+    ],
+    "file": "{tmp}/new.json",
+    "exit": 0
+  },
+  {
+    "name": "decide-0003",
+    "copy": "samples/records/CT-DEMO-0003.json",
+    "args": [
+      "decide",
+      "{tmp}/rec.json",
+      "--decision",
+      "Demo reviewer decision text.",
+      "--by",
+      "Qualified reviewer (demo)",
+      "--rationale",
+      "Reviewed all intake answers and the return plan.",
+      "--date",
+      "2026-04-20"
+    ],
+    "file": "{tmp}/rec.json",
+    "exit": 0
+  },
+  {
+    "name": "decide-0002-unicode",
+    "copy": "samples/records/CT-DEMO-0002.json",
+    "args": [
+      "decide",
+      "{tmp}/rec.json",
+      "--decision",
+      "Entscheidung \u00fcber \u201cDEMO\u201d",
+      "--by",
+      "Pr\u00fcfer (demo)",
+      "--rationale",
+      "Gepr\u00fcft: alle Antworten \u2013 caf\u00e9 \u00e9t\u00e9 \u2713.",
+      "--date",
+      "2026-03-05"
+    ],
+    "file": "{tmp}/rec.json",
+    "exit": 0
+  }
+]

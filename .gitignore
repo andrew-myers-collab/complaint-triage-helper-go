@@ -1,0 +1,14 @@
+# Go build output
+/ctriage
+/ctriage.exe
+/complaint-triage-helper-go
+/complaint-triage-helper-go.exe
+*.test
+*.out
+*.wasm
+demo-output.txt
+my-records/
+# Python cache from golden/make_golden.py
+__pycache__/
+.idea/
+.vscode/

@@ -1,0 +1,35 @@
+# Complaint intake CT-DEMO-0003
+
+Flow DEMO-INTAKE 1.0 (SHA-256 `0b70c9c3bdd071245c75ff2d841f0ab25a211a24f95926feb681ff0d05c8021c`). Entered by Complaint handler on 2026-04-15T09:00:00.
+
+## Answers
+
+| Question | Answer | Reason or evidence |
+|---|---|---|
+| Describe the event in the reporter's words. | DEMO-3003 handpiece stopped after 10 seconds of use; procedure finished with a spare. | - |
+| DEMO catalog number of the device (for example DEMO-1001). | DEMO-3003 | catalog number on the returned unit label |
+| Lot number, if known. | DEMO-LOT-31 | - |
+| Was the device used as labeled, according to the reporter? | yes | reporter confirms use per the instructions for use |
+| Does the report mention any injury or medical treatment? | no | reporter states no injury and no delay of treatment |
+| Does the report describe a device malfunction (the device did not perform as intended)? | yes | device stopped during use |
+| Describe the malfunction as reported. | Motor stopped; no smoke or heat noted. | intake call notes |
+| Has the same problem been reported before for this device? | first report | no earlier complaint for DEMO-3003 in the demo log |
+| Has the device been returned for evaluation? | yes | - |
+| Number of units involved. | 1 | - |
+| Reporter type. | sales representative | - |
+| Date the company first became aware of the event | 2026-04-14 | date of the sales representative call |
+| Other notes for the reviewer. | Unit received at the demo returns desk. | - |
+
+## Points for the reviewer
+
+- **MALFUNCTION_DESCRIBED**: The report describes a device malfunction. A qualified person must review it against the company MDR procedure.
+
+## Reference dates
+
+Reference dates only: aware 2026-04-14; +30 calendar days 2026-05-14; +5 work days 2026-04-21
+
+_Reference dates only. The reviewer decides which time frame, if any, applies (see 21 CFR 803.50 and 803.53)._
+
+## Decision
+
+Reportability decision: NOT MADE. This tool does not decide reportability. Decision by: ____ Date: ____  

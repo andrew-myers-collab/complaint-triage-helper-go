@@ -1,0 +1,157 @@
+{
+  "flow_id": "DEMO-INTAKE",
+  "version": "1.0",
+  "start": "q_event",
+  "nodes": {
+    "q_event": {
+      "type": "text",
+      "text": "Describe the event in the reporter's words.",
+      "reason": false,
+      "next": "q_catalog"
+    },
+    "q_catalog": {
+      "type": "text",
+      "text": "DEMO catalog number of the device (for example DEMO-1001).",
+      "reason": true,
+      "next": "q_lot"
+    },
+    "q_lot": {
+      "type": "text",
+      "text": "Lot number, if known.",
+      "reason": false,
+      "next": "q_labeled",
+      "required": false
+    },
+    "q_labeled": {
+      "type": "choice",
+      "text": "Was the device used as labeled, according to the reporter?",
+      "reason": true,
+      "next": "q_injury",
+      "choices": [
+        "yes",
+        "no",
+        "unknown"
+      ],
+      "flags": {
+        "no": [
+          "USE_NOT_AS_LABELED"
+        ],
+        "unknown": [
+          "USE_UNKNOWN"
+        ]
+      }
+    },
+    "q_injury": {
+      "type": "yes_no",
+      "text": "Does the report mention any injury or medical treatment?",
+      "reason": true,
+      "next": {
+        "yes": "q_injury_detail",
+        "no": "q_malfunction"
+      },
+      "flags": {
+        "yes": [
+          "INJURY_MENTIONED"
+        ]
+      }
+    },
+    "q_injury_detail": {
+      "type": "text",
+      "text": "Describe the injury or treatment as reported. Do not enter patient identity.",
+      "reason": true,
+      "next": "q_malfunction"
+    },
+    "q_malfunction": {
+      "type": "yes_no",
+      "text": "Does the report describe a device malfunction (the device did not perform as intended)?",
+      "reason": true,
+      "next": {
+        "yes": "q_malfunction_detail",
+        "no": "q_packaging"
+      },
+      "flags": {
+        "yes": [
+          "MALFUNCTION_DESCRIBED"
+        ]
+      }
+    },
+    "q_malfunction_detail": {
+      "type": "text",
+      "text": "Describe the malfunction as reported.",
+      "reason": true,
+      "next": "q_recurrence"
+    },
+    "q_recurrence": {
+      "type": "choice",
+      "text": "Has the same problem been reported before for this device?",
+      "reason": true,
+      "next": "q_returned",
+      "choices": [
+        "first report",
+        "known recurrence",
+        "unknown"
+      ],
+      "flags": {
+        "known recurrence": [
+          "RECURRENCE"
+        ]
+      }
+    },
+    "q_packaging": {
+      "type": "yes_no",
+      "text": "Is the complaint about packaging, labeling, or appearance only?",
+      "reason": true,
+      "next": "q_returned"
+    },
+    "q_returned": {
+      "type": "choice",
+      "text": "Has the device been returned for evaluation?",
+      "reason": false,
+      "next": "q_units",
+      "choices": [
+        "yes",
+        "no",
+        "expected"
+      ]
+    },
+    "q_units": {
+      "type": "number",
+      "text": "Number of units involved.",
+      "reason": false,
+      "next": "q_reporter"
+    },
+    "q_reporter": {
+      "type": "choice",
+      "text": "Reporter type.",
+      "reason": false,
+      "next": "q_aware",
+      "choices": [
+        "clinician",
+        "distributor",
+        "sales representative",
+        "patient",
+        "other"
+      ]
+    },
+    "q_aware": {
+      "type": "date",
+      "text": "Date the company first became aware of the event",
+      "reason": true,
+      "next": "q_notes"
+    },
+    "q_notes": {
+      "type": "text",
+      "text": "Other notes for the reviewer.",
+      "reason": false,
+      "next": "end",
+      "required": false
+    }
+  },
+  "flags": {
+    "INJURY_MENTIONED": "The report mentions an injury. A qualified person must review it against the company MDR procedure.",
+    "MALFUNCTION_DESCRIBED": "The report describes a device malfunction. A qualified person must review it against the company MDR procedure.",
+    "USE_NOT_AS_LABELED": "The reporter says the device was not used as labeled. A qualified person must review the use and the labeling.",
+    "USE_UNKNOWN": "The use of the device is not known. Ask the reporter for more information.",
+    "RECURRENCE": "The same problem was reported before. A qualified person must review the trend."
+  }
+}

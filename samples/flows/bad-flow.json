@@ -1,0 +1,40 @@
+{
+  "flow_id": "DEMO-BAD",
+  "version": "0.1",
+  "start": "q_start",
+  "nodes": {
+    "q_start": {
+      "type": "yes_no",
+      "text": "Was the device opened?",
+      "reason": true,
+      "next": {
+        "yes": "q_loop_a"
+      }
+    },
+    "q_loop_a": {
+      "type": "yes_no",
+      "text": "Loop step A?",
+      "reason": true,
+      "next": {
+        "yes": "q_loop_b",
+        "no": "q_ghost"
+      }
+    },
+    "q_loop_b": {
+      "type": "yes_no",
+      "text": "Loop step B?",
+      "reason": true,
+      "next": {
+        "yes": "q_loop_a",
+        "no": "q_final"
+      }
+    },
+    "q_final": {
+      "type": "text",
+      "text": "Confirm that the event is reportable.",
+      "reason": true,
+      "next": "end"
+    }
+  },
+  "flags": {}
+}

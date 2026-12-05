@@ -1,0 +1,5 @@
+ERROR FLW001 q_loop_a: next target 'q_ghost' is not a node ID or 'end'
+ERROR FLW003 q_loop_a: cycle: q_loop_a -> q_loop_b -> q_loop_a
+ERROR FLW004 q_start: next map has no entry for answer 'no'
+ERROR FLW006 q_final: text contains the decision phrase 'is reportable'
+samples/flows/bad-flow.json: 4 error(s), 0 warning(s)

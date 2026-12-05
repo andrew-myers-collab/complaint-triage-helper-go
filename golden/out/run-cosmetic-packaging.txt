@@ -1,0 +1,94 @@
+{
+  "record_id": "CT-DEMO-0001",
+  "flow_id": "DEMO-INTAKE",
+  "flow_version": "1.0",
+  "flow_sha256": "0b70c9c3bdd071245c75ff2d841f0ab25a211a24f95926feb681ff0d05c8021c",
+  "entered_by": "Complaint handler",
+  "created": "2026-02-11T09:00:00",
+  "answers": [
+    {
+      "node": "q_event",
+      "question": "Describe the event in the reporter's words.",
+      "answer": "Outer carton of a DEMO-1001 kit arrived crushed; product inside looked intact.",
+      "reason": null,
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_catalog",
+      "question": "DEMO catalog number of the device (for example DEMO-1001).",
+      "answer": "DEMO-1001",
+      "reason": "catalog number printed on the carton label photo",
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_lot",
+      "question": "Lot number, if known.",
+      "answer": "DEMO-LOT-07",
+      "reason": null,
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_labeled",
+      "question": "Was the device used as labeled, according to the reporter?",
+      "answer": "yes",
+      "reason": "device was not used; complaint is about the carton",
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_injury",
+      "question": "Does the report mention any injury or medical treatment?",
+      "answer": "no",
+      "reason": "intake call notes: no use, no person involved",
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_malfunction",
+      "question": "Does the report describe a device malfunction (the device did not perform as intended)?",
+      "answer": "no",
+      "reason": "product was not used",
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_packaging",
+      "question": "Is the complaint about packaging, labeling, or appearance only?",
+      "answer": "yes",
+      "reason": "photo shows crushed outer carton only",
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_returned",
+      "question": "Has the device been returned for evaluation?",
+      "answer": "expected",
+      "reason": null,
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_units",
+      "question": "Number of units involved.",
+      "answer": "2",
+      "reason": null,
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_reporter",
+      "question": "Reporter type.",
+      "answer": "distributor",
+      "reason": null,
+      "time": "2026-02-11T09:00:00"
+    },
+    {
+      "node": "q_aware",
+      "question": "Date the company first became aware of the event",
+      "answer": "2026-02-10",
+      "reason": "date of the intake call log entry DEMO-LOG-0110",
+      "time": "2026-02-11T09:00:00"
+    }
+  ],
+  "flags": [],
+  "reference_dates": {
+    "aware": "2026-02-10",
+    "plus_30_calendar_days": "2026-03-12",
+    "plus_5_work_days": "2026-02-17"
+  },
+  "decision": null
+}

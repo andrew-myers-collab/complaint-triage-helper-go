@@ -1,0 +1,25 @@
+Complaint intake CT-DEMO-0004 (flow DEMO-INTAKE 1.0)
+  Entered by: Complaint handler  Created: 2026-05-02T09:00:00
+  Flow SHA-256: 0b70c9c3bdd071245c75ff2d841f0ab25a211a24f95926feb681ff0d05c8021c
+Answers
+  Q: Describe the event in the reporter's words.  A: Reporter says a DEMO kit was missing one part.
+  Q: DEMO catalog number of the device (for example DEMO-1001).  A: (no answer)
+     Reason: (empty)
+  Q: Was the device used as labeled, according to the reporter?  A: unknown
+     Reason: reporter did not say
+  Q: Does the report mention any injury or medical treatment?  A: no
+     Reason: (empty)
+  Q: Does the report describe a device malfunction (the device did not perform as intended)?  A: no
+     Reason: missing part, not a malfunction
+  Q: Is the complaint about packaging, labeling, or appearance only?  A: yes
+     Reason: kit content complaint
+  Q: Has the device been returned for evaluation?  A: no
+  Q: Number of units involved.  A: 1
+  Q: Reporter type.  A: other
+  Q: Date the company first became aware of the event  A: 2026-05-01
+     Reason: date of the web form entry
+Points for the reviewer
+  - USE_UNKNOWN: The use of the device is not known. Ask the reporter for more information.
+Reference dates only: aware 2026-05-01; +30 calendar days 2026-05-31; +5 work days 2026-05-08
+  Reference dates only. The reviewer decides which time frame, if any, applies (see 21 CFR 803.50 and 803.53).
+Reportability decision: NOT MADE. This tool does not decide reportability. Decision by: ____ Date: ____

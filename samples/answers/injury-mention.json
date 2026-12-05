@@ -1,0 +1,46 @@
+{
+  "q_event": {
+    "answer": "Clinician says a DEMO-2002 instrument edge caught a glove during a procedure.",
+    "reason": ""
+  },
+  "q_catalog": {
+    "answer": "DEMO-2002",
+    "reason": "catalog number given by the reporter"
+  },
+  "q_labeled": {
+    "answer": "yes",
+    "reason": "reporter states normal use per the instructions for use"
+  },
+  "q_injury": {
+    "answer": "Y",
+    "reason": "reporter e-mail of 2026-03-03 says \"minor cut, bandage applied\""
+  },
+  "q_injury_detail": {
+    "answer": "Minor cut to a staff member's finger; bandage applied.",
+    "reason": "same e-mail"
+  },
+  "q_malfunction": {
+    "answer": "no",
+    "reason": "reporter does not describe a device failure"
+  },
+  "q_packaging": {
+    "answer": "no",
+    "reason": "complaint is not about packaging"
+  },
+  "q_returned": {
+    "answer": "no",
+    "reason": ""
+  },
+  "q_units": {
+    "answer": "1",
+    "reason": ""
+  },
+  "q_reporter": {
+    "answer": "clinician",
+    "reason": ""
+  },
+  "q_aware": {
+    "answer": "2026-03-03",
+    "reason": "date stamp of the reporter e-mail in the demo intake log"
+  }
+}

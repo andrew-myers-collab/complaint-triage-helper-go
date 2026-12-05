@@ -1,0 +1,29 @@
+{
+  "target": "samples/flows/bad-flow.json",
+  "findings": [
+    {
+      "id": "FLW001",
+      "sev": "ERROR",
+      "where": "q_loop_a",
+      "msg": "next target 'q_ghost' is not a node ID or 'end'"
+    },
+    {
+      "id": "FLW003",
+      "sev": "ERROR",
+      "where": "q_loop_a",
+      "msg": "cycle: q_loop_a -> q_loop_b -> q_loop_a"
+    },
+    {
+      "id": "FLW004",
+      "sev": "ERROR",
+      "where": "q_start",
+      "msg": "next map has no entry for answer 'no'"
+    },
+    {
+      "id": "FLW006",
+      "sev": "ERROR",
+      "where": "q_final",
+      "msg": "text contains the decision phrase 'is reportable'"
+    }
+  ]
+}

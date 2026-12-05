@@ -1,0 +1,46 @@
+{
+  "q_event": {
+    "answer": "Outer carton of a DEMO-1001 kit arrived crushed; product inside looked intact.",
+    "reason": ""
+  },
+  "q_catalog": {
+    "answer": "DEMO-1001",
+    "reason": "catalog number printed on the carton label photo"
+  },
+  "q_lot": {
+    "answer": "DEMO-LOT-07",
+    "reason": ""
+  },
+  "q_labeled": {
+    "answer": "yes",
+    "reason": "device was not used; complaint is about the carton"
+  },
+  "q_injury": {
+    "answer": "no",
+    "reason": "intake call notes: no use, no person involved"
+  },
+  "q_malfunction": {
+    "answer": "n",
+    "reason": "product was not used"
+  },
+  "q_packaging": {
+    "answer": "yes",
+    "reason": "photo shows crushed outer carton only"
+  },
+  "q_returned": {
+    "answer": "expected",
+    "reason": ""
+  },
+  "q_units": {
+    "answer": "2",
+    "reason": ""
+  },
+  "q_reporter": {
+    "answer": "distributor",
+    "reason": ""
+  },
+  "q_aware": {
+    "answer": "2026-02-10",
+    "reason": "date of the intake call log entry DEMO-LOG-0110"
+  }
+}

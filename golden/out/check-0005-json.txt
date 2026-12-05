@@ -1,0 +1,11 @@
+{
+  "target": "samples/records/CT-DEMO-0005.json",
+  "findings": [
+    {
+      "id": "REC004",
+      "sev": "ERROR",
+      "where": "decision",
+      "msg": "record changed after the decision (record_sha256 does not match)"
+    }
+  ]
+}

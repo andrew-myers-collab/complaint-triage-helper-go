@@ -1,0 +1,27 @@
+Complaint intake CT-DEMO-0002 (flow DEMO-INTAKE 1.0)
+  Entered by: Complaint handler  Created: 2026-03-04T09:00:00
+  Flow SHA-256: 0b70c9c3bdd071245c75ff2d841f0ab25a211a24f95926feb681ff0d05c8021c
+Answers
+  Q: Describe the event in the reporter's words.  A: Clinician says a DEMO-2002 instrument edge caught a glove during a procedure.
+  Q: DEMO catalog number of the device (for example DEMO-1001).  A: DEMO-2002
+     Reason: catalog number given by the reporter
+  Q: Was the device used as labeled, according to the reporter?  A: yes
+     Reason: reporter states normal use per the instructions for use
+  Q: Does the report mention any injury or medical treatment?  A: yes
+     Reason: reporter e-mail of 2026-03-03 says "minor cut, bandage applied"
+  Q: Describe the injury or treatment as reported. Do not enter patient identity.  A: Minor cut to a staff member's finger; bandage applied.
+     Reason: same e-mail
+  Q: Does the report describe a device malfunction (the device did not perform as intended)?  A: no
+     Reason: reporter does not describe a device failure
+  Q: Is the complaint about packaging, labeling, or appearance only?  A: no
+     Reason: complaint is not about packaging
+  Q: Has the device been returned for evaluation?  A: no
+  Q: Number of units involved.  A: 1
+  Q: Reporter type.  A: clinician
+  Q: Date the company first became aware of the event  A: 2026-03-03
+     Reason: date stamp of the reporter e-mail in the demo intake log
+Points for the reviewer
+  - INJURY_MENTIONED: The report mentions an injury. A qualified person must review it against the company MDR procedure.
+Reference dates only: aware 2026-03-03; +30 calendar days 2026-04-02; +5 work days 2026-03-10
+  Reference dates only. The reviewer decides which time frame, if any, applies (see 21 CFR 803.50 and 803.53).
+Reportability decision: NOT MADE. This tool does not decide reportability. Decision by: ____ Date: ____
